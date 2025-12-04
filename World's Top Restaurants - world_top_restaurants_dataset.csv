@@ -1,0 +1,51 @@
+Restaurant Name,City,Country,Cuisine Type,Michelin Stars,Average Price USD,Chef,Established Year,Seating Capacity,Rating,Signature Dish,Years Operating,Price Category,Star Category,Continent
+Alchemist,Alba,Italy,Asian Fusion,0,85,Alain Passard,1897,10,4.5,20 Textures,8,Fine Dining,No Stars,Asia
+Alinea,Axpe,Singapore,Asian Fusion,0,95,Andoni Luis Aduriz,1972,12,4.5,Amazon Ants,9,Fine Dining,No Stars,Asia
+Alléno Paris,Bangkok,USA,Austrian Contemporary,0,125,André Chiang,1981,14,4.5,Ayu Fish,10,Fine Dining,No Stars,Asia
+Amber,Bangkok,France,Avant-garde,0,140,Bertrand Grébaut,1986,20,4.5,Barely Cooked Salmon,11,Fine Dining,No Stars,Asia
+Arpège,Barcelona,France,Basque,0,145,Björn Frantzén,1986,23,4.5,Black Truffle Explosion,11,Fine Dining,No Stars,Asia
+Arzak,Berlin,Sweden,Basque,0,155,Corey Lee,1989,25,4.6,Buttermilk Chicken,11,Luxury,No Stars,Asia
+Asador Etxebarri,Bogotá,USA,Basque Experimental,0,165,Dan Barber,1990,26,4.6,Cabbage & Caviar,12,Luxury,No Stars,Asia
+Atelier Crenn,Chicago,Italy,Basque Grill,0,165,Daniel Humm,1991,26,4.6,Causa Nikkei,12,Luxury,No Stars,Asia
+Azurmendi,Copenhagen,Spain,British Contemporary,0,165,Dave Pynt,1994,28,4.6,Celeriac Toast,13,Luxury,No Stars,Asia
+Benu,Copenhagen,USA,British Contemporary,0,180,Dominique Crenn,1994,28,4.6,Char Sui Duck,13,Luxury,No Stars,Asia
+Blue Hill at Stone Barns,Copenhagen,USA,Chilean Contemporary,0,185,Eneko Atxa,1995,28,4.6,Char with Hay,14,Luxury,No Stars,Europe
+Boragó,Dénia,France,Colombian Contemporary,1,195,Enrico Crippa,1998,30,4.6,Dehydrated Malt Flatbread,14,Luxury,One Star,Europe
+Burnt Ends,Errenteria,Italy,Contemporary American,1,210,Enrique Olvera,1998,30,4.6,Dentucky Fried Chicken,14,Luxury,One Star,Europe
+Central,Girona,Spain,Contemporary American,1,220,Eric Ripert,2000,32,4.6,Edible Stones,15,Luxury,One Star,Europe
+Den,Healdsburg,France,Contemporary American,1,235,Gaggan Anand,2000,35,4.6,El Mundo,15,Luxury,One Star,Europe
+Disfrutar,Hong Kong,Spain,Contemporary Catalan,2,245,Grant Achatz,2003,36,4.7,Esquites,15,Luxury,Three Stars,Europe
+El Celler de Can Roca,Larrabetzu,Denmark,Contemporary French,2,245,Heinz Beck,2003,36,4.7,Fagottelli,16,Luxury,Three Stars,Europe
+Eleven Madison Park,Lima,USA,Contemporary German,2,250,Heinz Reitbauer,2003,36,4.7,Fassona Beef,16,Luxury,Three Stars,Europe
+Florilège,Lima,USA,Contemporary Mexican,2,265,Hiroyasu Kawate,2004,38,4.7,Fermented Vegetables,17,Luxury,Three Stars,Europe
+Frantzén,London,Italy,Contemporary Mexican,2,265,Isaac McHale,2005,40,4.7,Five Ages of Parmigiano,17,Luxury,Three Stars,Europe
+Gaggan Anand,London,Spain,Contemporary Peruvian,2,270,James Lowe,2005,40,4.7,Grilled Turbot,17,Luxury,Three Stars,Europe
+Geranium,Menton,China,Contemporary Russian,2,275,Joan Roca,2005,40,4.7,Heirloom Tomatoes,17,Luxury,Three Stars,Europe
+L'Astrance,Mexico City,Denmark,Experimental,2,275,Jorge Vallejo,2005,40,4.7,Hokkaido Sea Urchin,18,Luxury,Three Stars,Europe
+La Pergola,Mexico City,Japan,Farm-to-Table,2,280,Juan Mari Arzak,2005,40,4.7,King Crab,18,Luxury,Three Stars,Europe
+Le Bernardin,Modena,USA,French,2,280,Julien Royer,2006,45,4.7,Kir Breton Royale,18,Luxury,Three Stars,Europe
+Le Calandre,Moscow,Germany,French,2,285,Kyle & Katina Connaughton,2007,45,4.7,Langoustine,19,Luxury,Three Stars,Europe
+Leo,New York,Japan,French Contemporary,2,285,Leonor Espinosa,2007,45,4.7,Lavender Honey Duck,20,Luxury,Three Stars,Europe
+Lyle's,New York,Japan,French Contemporary,2,285,Massimiliano Alajmo,2007,46,4.7,Lick It Up,20,Luxury,Three Stars,Europe
+Maido,New York,Austria,French Contemporary,3,290,Massimo Bottura,2008,48,4.7,Lobster Ravioli,20,Luxury,Three Stars,Europe
+Mirazur,Paris,USA,French Contemporary,3,295,Mauro Colagreco,2008,48,4.7,Massaman Curry,20,Luxury,Three Stars,Europe
+Momofuku Ko,Paris,Singapore,French Haute Cuisine,3,295,Mitsuharu Tsumura,2008,48,4.7,Mole Madre,20,Luxury,Three Stars,Europe
+Mugaritz,Paris,Hong Kong,French Seafood,3,298,Oriol Castro,2008,48,4.7,Octopus,21,Luxury,Three Stars,Europe
+Narisawa,Paris,Spain,French Vegetarian,3,305,Pascal Barbot,2009,48,4.7,Oysters and Pearls,22,Luxury,Three Stars,Europe
+Noma,Pocantico Hills,Spain,Italian,3,310,Paul Pairet,2009,50,4.8,Panchino,22,Premium,Three Stars,Europe
+Odette,Rome,Denmark,Italian,3,310,Quique Dacosta,2010,50,4.8,Piranha & Coca,22,Premium,Three Stars,Europe
+Osteria Francescana,Rubano,Spain,Italian Contemporary,3,320,Rasmus Kofoed,2010,50,4.8,Pork Chop,25,Premium,Three Stars,North America
+Piazza Duomo,San Francisco,UK,Italian Haute Cuisine,3,320,Rasmus Munk,2010,50,4.8,Radish & Roses,25,Premium,Three Stars,North America
+Pujol,San Francisco,Singapore,Japanese Innovative,3,325,René Redzepi,2011,50,4.8,Red Mullet,27,Premium,Two Stars,North America
+Quintonil,San Sebastián,France,Japanese Kaiseki,3,345,Richard Ekkebus,2011,50,4.8,Reindeer Moss,27,Premium,Two Stars,North America
+Quique Dacosta,Santiago,Peru,Japanese-Californian,3,350,Rodolfo Guzmán,2011,50,4.8,Rice with Seafood,30,Premium,Two Stars,North America
+Restaurant André,Shanghai,Peru,Mediterranean,3,365,Sean Gray,2012,52,4.8,Risotto,31,Premium,Two Stars,North America
+Restaurant Tim Raue,Singapore,Mexico,Mediterranean,3,380,Thomas & Mathias Sühring,2012,55,4.8,Roasted Egg,31,Premium,Two Stars,North America
+Septime,Singapore,Thailand,Mediterranean,3,385,Thomas Keller,2013,55,4.8,Root Vegetables,34,Premium,Two Stars,North America
+SingleThread,Singapore,Mexico,Modern BBQ,3,385,Tim Raue,2013,56,4.8,Salt Crusted Beetroot,35,Premium,Two Stars,North America
+Steirereck,Stockholm,Thailand,Molecular Gastronomy,3,390,Victor Arguinzoniz,2014,60,4.8,Sanger,36,Premium,Two Stars,North America
+Sühring,Tokyo,Chile,New Nordic,3,420,Virgilio Martínez,2014,60,4.8,Satoyama Cuisine,39,Ultra-Luxury,Two Stars,North America
+The Clove Club,Tokyo,USA,New Nordic,3,425,Vladimir Mukhin,2014,62,4.9,Sea Urchin,39,Ultra-Luxury,Two Stars,South America
+The French Laundry,Tokyo,Russia,Nikkei,3,450,Yannick Alléno,2015,64,4.9,Shaved Foie Gras,44,Ultra-Luxury,Two Stars,South America
+Ultraviolet,Vienna,Colombia,Nordic Contemporary,3,550,Yoshihiro Narisawa,2016,70,4.9,Thousand Year Quail Egg,53,Ultra-Luxury,Two Stars,South America
+White Rabbit,Yountville,UK,Progressive Indian,3,570,Zaiyu Hasegawa,2017,80,4.9,Whole Roasted Chicken,128,Ultra-Luxury,Two Stars,South America
